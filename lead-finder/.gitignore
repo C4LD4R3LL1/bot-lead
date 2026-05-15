@@ -1,0 +1,10 @@
+# Ignore output files and Python cache
+output/
+__pycache__/
+*.pyc
+
+# Optional: ignore local env files
+.env
+
+# Editor directories
+.vscode/

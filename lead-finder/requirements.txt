@@ -1,0 +1,7 @@
+# Dependências obrigatórias
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Necessário APENAS se usar SEARCH_METHOD = "scraper"
+# Após instalar, execute também: playwright install chromium
+playwright>=1.44.0
